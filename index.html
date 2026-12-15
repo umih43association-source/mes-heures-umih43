@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14284B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Mes heures">
+<meta name="robots" content="noindex, nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<title>Mes heures — UMIH 43</title>
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>Mes heures</h1>
+    <p id="subtitle">UMIH 43</p>
+  </div>
+  <button id="syncBtn" class="sync" type="button" aria-label="Synchroniser avec le Google Sheet">
+    <span id="syncDot" class="dot"></span><span id="syncTxt">Hors ligne</span>
+  </button>
+</header>
+
+<main id="main">
+  <section id="view-today" class="view" hidden></section>
+  <section id="view-counter" class="view" hidden></section>
+  <section id="view-leave" class="view" hidden></section>
+  <section id="view-history" class="view" hidden></section>
+  <section id="view-settings" class="view" hidden></section>
+</main>
+
+<nav class="tabs" aria-label="Navigation">
+  <button data-tab="today" type="button">Saisie</button>
+  <button data-tab="counter" type="button">Compteur</button>
+  <button data-tab="leave" type="button">Repos</button>
+  <button data-tab="history" type="button">Journal</button>
+  <button data-tab="settings" type="button">Réglages</button>
+</nav>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
